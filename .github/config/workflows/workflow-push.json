@@ -4,7 +4,7 @@
   "ci_concurrency_limit": 4,
   "ci_extra_release_content": [],
   "ci_production_url": "https://mla.niallbyrne.ca",
-  "ci_python_versions": ["3.9"],
+  "ci_python_versions": ["3.10"],
   "ci_trufflehog_extra_scan_args": "--only-verified",
   "ci_verbose_notifications": false
 }
