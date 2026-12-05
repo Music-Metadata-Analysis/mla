@@ -29,3 +29,7 @@ I've done a few incarnations of personal music data analysis over the years, but
 October 2021 - [Original Feature Set](./log/October-2021.md)
 
 October 2023 - [Count by Artist Feature](./log/October-2023.md)
+
+# API Access Deprecation
+
+December 2026 - [last.fm has announced deprecation of their API for non-free accounts](https://community.roonlabs.com/t/last-fm-api-keys-will-require-a-pro-subscription-from-1st-december/327784). I'm gong to put this project on hiatus.
