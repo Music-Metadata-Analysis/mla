@@ -1,4 +1,4 @@
-import { serverSideTranslations } from "next-i18next/serverSideTranslations";
+import { serverSideTranslations } from "next-i18next/pages/serverSideTranslations";
 import type { LocaleVendorSSRClientInterface } from "@src/vendors/types/integrations/locale/vendor.ssr.types";
 const i18n = require("@src/../next-i18next.config"); // Override i18Next config directly due to Vercel Issues
 

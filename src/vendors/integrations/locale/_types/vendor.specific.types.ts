@@ -1,5 +1,5 @@
-import type { appWithTranslation } from "next-i18next";
-import type { serverSideTranslations } from "next-i18next/serverSideTranslations";
+import { appWithTranslation } from "next-i18next/pages";
+import { serverSideTranslations } from "next-i18next/pages/serverSideTranslations";
 
 export type VendorSSRClientReturnType = ReturnType<
   typeof serverSideTranslations

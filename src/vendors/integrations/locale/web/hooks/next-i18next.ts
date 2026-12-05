@@ -1,4 +1,4 @@
-import { useTranslation } from "next-i18next";
+import { useTranslation } from "next-i18next/pages";
 import type { LocaleVendorHookInterface } from "@src/vendors/types/integrations/locale/vendor.types";
 
 const useNextI18NextHook = (

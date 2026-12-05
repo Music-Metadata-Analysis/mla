@@ -1,8 +1,8 @@
-import { serverSideTranslations } from "next-i18next/serverSideTranslations";
+import { serverSideTranslations } from "next-i18next/pages/serverSideTranslations";
 import NextI18NextClientSSR from "../next-i18next";
 const i18n = require("@src/../next-i18next.config");
 
-jest.mock("next-i18next/serverSideTranslations");
+jest.mock("next-i18next/pages/serverSideTranslations");
 
 const MockedServerSideTranslations = jest.mocked(serverSideTranslations);
 

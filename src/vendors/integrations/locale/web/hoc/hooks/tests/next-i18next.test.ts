@@ -1,11 +1,11 @@
 import { renderHook } from "@testing-library/react";
 import dk from "deep-keys";
-import { useTranslation } from "next-i18next";
+import { useTranslation } from "next-i18next/pages";
 import useNextI18NextVendor from "../next-i18next";
 import { mockLocaleVendorHook as mockHookValues } from "@src/vendors/integrations/locale/__mocks__/vendor.mock";
 import type { LocaleVendorHookInterface } from "@src/vendors/types/integrations/locale/vendor.types";
 
-jest.mock("next-i18next");
+jest.mock("next-i18next/pages");
 
 describe("useNextI18NextVendor", () => {
   let received: ReturnType<typeof arrange>;
